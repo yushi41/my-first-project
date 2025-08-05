@@ -1,0 +1,23 @@
+.red-button {
+    background-color: #ff4b4b; /* 鮮やかな赤色 */
+    color: white; /* 文字は白色 */
+    border: none; /* 枠線なし */
+    border-radius: 8px; /* 角を少し丸く */
+    padding: 15px 30px; /* 内側の余白 */
+    font-size: 16px; /* 文字の大きさ */
+    font-weight: bold; /* 文字を太く */
+    cursor: pointer; /* カーソルを指マークに */
+    transition: background-color 0.3s ease, transform 0.2s ease; /* アニメーション効果 */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1); /* 影をつける */
+}
+
+.red-button:hover {
+    background-color: #ff2222; /* マウスを乗せたら少し濃い赤に */
+    transform: translateY(-2px); /* 少し上に動く */
+}
+
+.red-button:active {
+    background-color: #d60000; /* クリックした瞬間の色 */
+    transform: translateY(0); /* 元の位置に戻す */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2); /* 影を浅くする */
+}
